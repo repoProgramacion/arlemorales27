@@ -24,11 +24,7 @@
 ### 📚 Proyectos destacados
 Sistema de fildelizacion y retencion de Claro.
 
-### 📊 Mi actividad en GitHub
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tuusername&show_icons=true&theme=radical&hide_border=true" alt="Estadísticas" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tuusername&theme=radical&hide_border=true" alt="Racha" width="48%"/>
-</p>
+
 
 ### 📫 Contáctame
 - LinkedIn: [linkedin.com/in/arlemorales](https://www.linkedin.com/in/arle-morales-ortiz-b8018065/)
